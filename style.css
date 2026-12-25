@@ -138,3 +138,24 @@ fieldset legend { padding:0 }
 .rate-card .fields + button { margin-top:10px }
 
 .mismatch{grid-column:1/-1}.mismatch>summary{cursor:pointer;min-height:44px;padding:12px 0;font-size:13px;font-weight:700}.rate-card summary small{font-size:12px;color:var(--muted);font-weight:500;margin-inline:3px}
+
+/* v0.2: keep actual cost comparison visible beside editable assumptions. */
+.hero-stage{min-height:0;padding:25px 0 14px}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero-art{max-width:320px}
+.comparison-graphic{background:#eef1e1;border:1px solid #d6ddc3;border-radius:12px;padding:13px;margin-bottom:14px}
+.comparison-graphic h3{margin:0;line-height:1.35;font-size:17px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.comparison-graphic h3 span{font-size:11px;color:#39531b}
+.comparison-graphic p{font-size:12px;color:var(--muted);margin:5px 0 10px}
+.compare-group{border-top:1px solid #d0d8bd;padding:10px 0 4px}
+.compare-group h4{margin:0 0 6px;font-size:12px;font-weight:790}
+.compare-row{margin:0 0 9px}
+.compare-label{display:flex;justify-content:space-between;gap:8px;align-items:baseline;color:#293321;font-size:12px}
+.compare-label span{min-width:0;overflow-wrap:anywhere}
+.compare-label strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+.compare-track{height:7px;border-radius:10px;background:#dce2cc;overflow:hidden;margin-top:3px}
+.compare-track i{display:block;height:100%;background:#61803d;border-radius:10px}
+.compare-group[data-kind=sample] .compare-track i{background:#a28a45}
+.comparison-empty{font-size:12px;color:var(--warn);padding:10px;background:#faefd7;border-radius:8px}
+@media(min-width:920px){.hero-stage{min-height:215px;padding:15px 0}.hero-art{max-width:315px;margin-inline:auto}.workspace{padding-top:17px}}
+@media(max-width:669px){.hero-stage{grid-template-columns:1fr minmax(95px,.55fr);gap:4px;padding:17px 0 14px}.hero-art{width:100%;margin:0}.hero h1{font-size:clamp(28px,7.5vw,44px)}.eyebrow{font-size:11px;margin-bottom:7px}.deck{font-size:12px;margin-top:8px}.art-note{display:none}.summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
